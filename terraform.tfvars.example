@@ -1,0 +1,5 @@
+resource_group_name  = "rg-terraform-backend"
+location             = "Central India"
+storage_account_name = "satfstateexample2026"
+container_name       = "tfstate"
+enable_delete_lock   = true
